@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="NGramCounter:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/NGramCounter_jar</output-path>
+    <root id="archive" name="NGramCounter.jar">
+      <element id="module-output" name="NGramCounter" />
+    </root>
+  </artifact>
+</component>
